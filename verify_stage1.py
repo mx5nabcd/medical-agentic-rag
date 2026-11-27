@@ -1027,7 +1027,7 @@ def build_argument_parser():
     parser.add_argument("--log", type=str, default=None,
                         help="로그 파일 경로 (기본값: result/system1_{data}_{mode}.txt)")
     parser.add_argument("--indices_file", type=str, default=None,
-                        help="실행할 문제 인덱스 목록이 담긴 JSON 파일 경로 (선택적 구제 실행용)")
+                        help="실행할 문제 인덱스 목록이 담긴 JSON 파일 경로 (일부 문항 재평가용)")
     parser.add_argument("--d2_mode", choices=["legacy"], default="legacy",
                         help="학위논문 실험에 사용한 객관식 선택지 보정 방식")
     return parser
@@ -1040,7 +1040,6 @@ def main():
     if args.workers <= 0:
         parser.error("--workers는 양수여야 합니다.")
 
-    # 1. DualLogger 활성화 (지정된 로그 파일 또는 cmd_log.txt에 실시간 누적 저장)
     log_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "result")
     cmd_log_path = args.log or os.path.join(log_dir, f"system1_{args.data}_{args.mode}.txt")
     results_jsonl_path = args.output or os.path.join(log_dir, f"system1_{args.data}_{args.mode}.jsonl")

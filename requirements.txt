@@ -1,4 +1,5 @@
-# Python 3.11 evaluation client. Install the appropriate PyTorch build for your GPU.
+# Evaluation client (Python 3.11); serve the models in a separate vLLM environment.
 pyserini==1.6.0
 transformers==5.16.1
 torch==2.14.1
+datasets

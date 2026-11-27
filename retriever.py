@@ -17,7 +17,6 @@ class MedRAGRetriever:
         self.textbooks_searcher = None
         self.pubmed_searcher = None
         self.statpearls_searcher = None
-        self.wikipedia_searcher = None
         self.reranker_model = None
         self.reranker_tokenizer = None
         self.device = self.config.device
@@ -84,9 +83,6 @@ class MedRAGRetriever:
             active_corpora = {"textbooks", "pubmed"}
         else:
             active_corpora = {c.strip() for c in corpus_lower.split(",") if c.strip()}
-        
-        # 위키피디아는 어떤 경우에도 100% 영구 배제
-        active_corpora.discard("wikipedia")
         
         # 1. Textbooks 인덱스에서 독립적으로 k_per_corpus개 추출
         if "textbooks" in active_corpora and self.textbooks_searcher is not None:

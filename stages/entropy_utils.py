@@ -1,6 +1,5 @@
 """
 MA-RAG (ICML 2026) Equation 5: Intrinsic Uncertainty (Shannon Entropy) 계산 모듈
-고정값/더미값 절대 사용 금지 (실패 시 즉시 예외 발생)
 """
 import math
 from typing import List, Dict, Any, Tuple

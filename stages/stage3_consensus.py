@@ -3,7 +3,6 @@ Stage 3: Evidence-Rich Unified Consensus Synthesis (통합 최종 합의 소견 
 - Stage 2 갈등 진단 전문 + K=2 타겟 쿼리 보충 검색 문헌(D_new)
 - E_CoT / E_RAG 각자의 섀넌 엔트로피(MA-RAG Q_int) 확신도 수치
 - 이를 단일 최종 합성 프롬프트로 통합 주입하여 최종 선택지 및 종합 임상 소견서 확정
-- 고정값/더미값 절대 사용 금지 (실패 시 즉시 예외 발생)
 """
 import re
 from typing import Optional, Any, List, Dict

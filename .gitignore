@@ -9,10 +9,8 @@ __pycache__/
 .DS_Store
 .ssh/
 .aws/
-.codex/
 *.pem
 *.key
-runpod_key*
 *.bak
 *.log
 *.jsonl
@@ -29,5 +27,3 @@ runpod_key*
 /models/
 /corpus/
 /hf_hub/
-/cmd_log.txt
-/:memory:.ses
